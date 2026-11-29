@@ -7,6 +7,7 @@ description: "Kubernetes Security: a 3-day hands-on CKS preparation course on cl
 
 import CourseSchema from '@site/src/components/CourseSchema';
 import CourseFaq from '@site/src/components/CourseFaq';
+import Lesson from '@site/src/components/Lesson';
 
 <CourseSchema
   name="Kubernetes Security"
@@ -76,14 +77,16 @@ To get the most out of this course, you should have:
 
 ### Day 1
 
-#### Course introduction
+<Lesson title="Course introduction">
 
 - Course goals
 - Recommended lectures
 - Kubernetes certifications
 - Your practice environment
 
-#### Role-Based Access Control
+</Lesson>
+
+<Lesson title="Role-Based Access Control">
 
 - Authorization with RBAC
 - Roles and ClusterRoles
@@ -94,7 +97,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Create a user with limited access on a Kubernetes namespace
 
-#### Services and Load Balancing
+</Lesson>
+
+<Lesson title="Services and Load Balancing">
 
 - Multi-Port Services
 - Service types
@@ -105,7 +110,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Exposing your application inside and outside of a Kubernetes cluster
 
-#### Advanced Kubernetes Networking
+</Lesson>
+
+<Lesson title="Advanced Kubernetes Networking">
 
 - Networking implementation on Kubernetes
 - Container Network Interface (CNI)
@@ -116,7 +123,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Secure an application using network policies
 
-#### CIS Benchmarks
+</Lesson>
+
+<Lesson title="CIS Benchmarks">
 
 - CIS Kubernetes Benchmark overview
 - Running kube-bench to audit cluster components
@@ -125,9 +134,11 @@ To get the most out of this course, you should have:
 
 **Lab:** Run kube-bench and fix failing CIS checks
 
+</Lesson>
+
 ### Day 2
 
-#### Cluster Hardening
+<Lesson title="Cluster Hardening">
 
 - Restricting anonymous and unauthenticated API access
 - API Server admission controllers overview
@@ -139,7 +150,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Restrict a container using AppArmor and Seccomp profiles
 
-#### ConfigMaps and Secrets
+</Lesson>
+
+<Lesson title="ConfigMaps and Secrets">
 
 - ConfigMaps
 - Secrets
@@ -148,7 +161,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Use secrets and ConfigMaps to decouple configuration for an existing application
 
-#### Supply Chain Security
+</Lesson>
+
+<Lesson title="Supply Chain Security">
 
 - Dockerfile security best practices (non-root user, fixed image tags)
 - Minimizing base image footprint (distroless, multi-stage builds)
@@ -156,7 +171,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Scan images for vulnerabilities
 
-#### Admission Controllers & Policy Enforcement
+</Lesson>
+
+<Lesson title="Admission Controllers & Policy Enforcement">
 
 - Kubernetes Admission Controllers overview
 - ValidatingWebhookConfiguration and MutatingWebhookConfiguration
@@ -165,7 +182,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Configure ImagePolicyWebhook and enforce admission policies
 
-#### Pod Security Standards
+</Lesson>
+
+<Lesson title="Pod Security Standards">
 
 - Pod Security Admission (PSA) overview
 - Privileged, Baseline and Restricted security profiles
@@ -175,9 +194,11 @@ To get the most out of this course, you should have:
 
 **Lab:** Enforce Pod Security Standards on a namespace
 
+</Lesson>
+
 ### Day 3
 
-#### Observability
+<Lesson title="Observability">
 
 - Monitoring Kubernetes components with Prometheus
 - Set up Prometheus on Kubernetes
@@ -187,7 +208,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Use Prometheus to monitor Kubernetes components and configure audit logging
 
-#### Runtime Security
+</Lesson>
+
+<Lesson title="Runtime Security">
 
 - Introduction to runtime investigation
 - Capturing container syscall activity
@@ -196,20 +219,26 @@ To get the most out of this course, you should have:
 
 **Lab:** Investigate suspicious container activity and save incident logs
 
-#### Interacting with Kubernetes using AI agents
+</Lesson>
+
+<Lesson title="Interacting with Kubernetes using AI agents">
 
 - The agent as a new identity: dedicated ServiceAccount, least-privilege RBAC, short-lived tokens, audit logs of every agent action
 - New attack surface: prompt injection from cluster data (logs, annotations, ConfigMaps), untrusted skills and MCP servers as a supply chain risk
 - Guardrails: AGENTS.md rules, permission modes and command allowlists in Claude Code and OpenCode, admission policies as the last line of defense
 - Agents for security work: triaging kube-bench and Trivy findings, with a human validating every remediation
 
-#### Kubernetes Security CTF
+</Lesson>
+
+<Lesson title="Kubernetes Security CTF">
 
 - Introduction to the CTF platform and rules
 - Security-focused challenges covering all CKS domains
 - Team-based competitive format
 
 **Lab:** Solve real Kubernetes security challenges in a 2h "Capture the Flag" session
+
+</Lesson>
 
 ## Frequently asked questions {/* #faq */}
 

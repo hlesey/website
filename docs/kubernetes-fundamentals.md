@@ -7,6 +7,7 @@ description: "Kubernetes Fundamentals: a 2-day hands-on course on Docker, Kubern
 
 import CourseSchema from '@site/src/components/CourseSchema';
 import CourseFaq from '@site/src/components/CourseFaq';
+import Lesson from '@site/src/components/Lesson';
 
 <CourseSchema
   name="Kubernetes Fundamentals"
@@ -68,14 +69,16 @@ To get the most out of this course, you should have:
 
 ### Day 1
 
-#### Course introduction
+<Lesson title="Course introduction">
 
 - Course goals
 - Recommended lectures
 - Kubernetes certifications
 - Your practice environment
 
-#### Docker Overview
+</Lesson>
+
+<Lesson title="Docker Overview">
 
 - Docker internals and security
 - Containers vs VMs
@@ -84,7 +87,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Set up your Docker host machine
 
-#### Application containerization
+</Lesson>
+
+<Lesson title="Application containerization">
 
 - Docker images
 - Containers
@@ -95,7 +100,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Configure, build and run applications using Docker
 
-#### Kubernetes architecture
+</Lesson>
+
+<Lesson title="Kubernetes architecture">
 
 - Kubernetes adoption
 - Kubernetes features
@@ -103,7 +110,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Set up your Kubernetes lab cluster
 
-#### Understanding the Kubernetes API
+</Lesson>
+
+<Lesson title="Understanding the Kubernetes API">
 
 - API Terminology
 - Interact with Kubernetes API
@@ -112,9 +121,11 @@ To get the most out of this course, you should have:
 
 **Lab:** Interacting with Kubernetes API using kubectl and the Kubernetes dashboard
 
+</Lesson>
+
 ### Day 2
 
-#### Pods
+<Lesson title="Pods">
 
 - Pod manifest
 - Pod operations (create, list, delete, update, debug)
@@ -124,7 +135,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Deploy, monitor and configure resource management for Pods
 
-#### ReplicaSets and Deployments
+</Lesson>
+
+<Lesson title="ReplicaSets and Deployments">
 
 - Controller Objects
 - ReplicaSets and Deployments
@@ -134,7 +147,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Deploy a real application on a Kubernetes cluster
 
-#### Persistence in Kubernetes
+</Lesson>
+
+<Lesson title="Persistence in Kubernetes">
 
 - Types of Volumes
 - Persistent Volume
@@ -142,7 +157,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Add persistence to an existing application deployed on a Kubernetes cluster
 
-#### ConfigMaps and Secrets
+</Lesson>
+
+<Lesson title="ConfigMaps and Secrets">
 
 - ConfigMaps
 - Secrets
@@ -150,6 +167,8 @@ To get the most out of this course, you should have:
 - Encrypting secrets in etcd
 
 **Lab:** Use secrets and ConfigMaps to decouple configuration for an existing application deployed on a Kubernetes cluster
+
+</Lesson>
 
 ## Frequently asked questions {/* #faq */}
 

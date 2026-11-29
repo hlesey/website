@@ -7,6 +7,7 @@ description: "Kubernetes for Developers: curs practic de 3 zile pentru pregatire
 
 import CourseSchema from '@site/src/components/CourseSchema';
 import CourseFaq from '@site/src/components/CourseFaq';
+import Lesson from '@site/src/components/Lesson';
 
 <CourseSchema
   name="Kubernetes for Developers"
@@ -78,14 +79,16 @@ Pentru a profita la maximum de acest curs, ar trebui sa ai:
 
 ### Ziua 1
 
-#### Course introduction
+<Lesson title="Course introduction">
 
 - Course goals
 - Recommended lectures
 - Kubernetes certifications
 - Your practice environment
 
-#### Pods
+</Lesson>
+
+<Lesson title="Pods">
 
 - Pod manifest
 - Pod operations (create, list, delete, update, debug)
@@ -95,7 +98,9 @@ Pentru a profita la maximum de acest curs, ar trebui sa ai:
 
 **Lab:** Deploy, monitor and configure resource management for Pods
 
-#### Services and Load Balancing
+</Lesson>
+
+<Lesson title="Services and Load Balancing">
 
 - Multi-Port Services
 - Service types
@@ -105,7 +110,9 @@ Pentru a profita la maximum de acest curs, ar trebui sa ai:
 
 **Lab:** Exposing your application inside and outside of a Kubernetes cluster
 
-#### ReplicaSets and Deployments
+</Lesson>
+
+<Lesson title="ReplicaSets and Deployments">
 
 - Controller Objects
 - ReplicaSets and Deployments
@@ -115,7 +122,9 @@ Pentru a profita la maximum de acest curs, ar trebui sa ai:
 
 **Lab:** Deploy a real application on a Kubernetes cluster
 
-#### Jobs and CronJobs
+</Lesson>
+
+<Lesson title="Jobs and CronJobs">
 
 - Parallel and Non-parallel Jobs
 - Job Termination and Cleanup
@@ -123,9 +132,11 @@ Pentru a profita la maximum de acest curs, ar trebui sa ai:
 
 **Lab:** Deploy short-lived applications using Jobs and CronJobs on a Kubernetes cluster
 
+</Lesson>
+
 ### Ziua 2
 
-#### Persistence in Kubernetes
+<Lesson title="Persistence in Kubernetes">
 
 - Types of Volumes
 - Persistent Volume
@@ -133,7 +144,9 @@ Pentru a profita la maximum de acest curs, ar trebui sa ai:
 
 **Lab:** Add persistence to an existing application deployed on a Kubernetes cluster
 
-#### ConfigMaps and Secrets
+</Lesson>
+
+<Lesson title="ConfigMaps and Secrets">
 
 - ConfigMaps
 - Secrets
@@ -142,7 +155,9 @@ Pentru a profita la maximum de acest curs, ar trebui sa ai:
 
 **Lab:** Use secrets and ConfigMaps to decouple configuration for an existing application deployed on a Kubernetes cluster
 
-#### Role-Based Access Control
+</Lesson>
+
+<Lesson title="Role-Based Access Control">
 
 - Authorization with RBAC
 - Roles and ClusterRoles
@@ -152,7 +167,9 @@ Pentru a profita la maximum de acest curs, ar trebui sa ai:
 
 **Lab:** Create a user with limited access on a Kubernetes namespace
 
-#### Package management with Helm
+</Lesson>
+
+<Lesson title="Package management with Helm">
 
 - Helm Charts
 - Working with Chart Repositories
@@ -160,9 +177,11 @@ Pentru a profita la maximum de acest curs, ar trebui sa ai:
 
 **Lab:** Deploy an application on a Kubernetes cluster using Helm
 
+</Lesson>
+
 ### Ziua 3
 
-#### Observability
+<Lesson title="Observability">
 
 - Monitoring Kubernetes components with Prometheus
 - Set up Prometheus on Kubernetes
@@ -171,7 +190,9 @@ Pentru a profita la maximum de acest curs, ar trebui sa ai:
 
 **Lab:** Use Prometheus to monitor Kubernetes components
 
-#### Deployment strategies on Kubernetes
+</Lesson>
+
+<Lesson title="Deployment strategies on Kubernetes">
 
 - Recreate strategy
 - RollingUpdate strategy
@@ -182,20 +203,26 @@ Pentru a profita la maximum de acest curs, ar trebui sa ai:
 
 **Lab:** Deploy an application on Kubernetes using Blue/Green and Canary strategies
 
-#### Interacting with Kubernetes using AI agents
+</Lesson>
+
+<Lesson title="Interacting with Kubernetes using AI agents">
 
 - AI agents for developers: Claude Code and OpenCode writing manifests and Helm charts
 - AGENTS.md and skills in the application repository: namespaces, registries, labels and deployment conventions
 - Guardrails: a namespace-scoped ServiceAccount for the agent, development clusters
 - Agent-assisted debugging: logs, events and probes, with a human reviewing every change
 
-#### Troubleshooting and CTF
+</Lesson>
+
+<Lesson title="Troubleshooting and CTF">
 
 - Logging
 - Strategies to debug applications and Kubernetes components
 - Troubleshooting an application deployed on a Kubernetes cluster
 
 **Lab:** Solve real Kubernetes application challenges in a 2h "Capture the Flag" session
+
+</Lesson>
 
 ## Intrebari frecvente {/* #faq */}
 

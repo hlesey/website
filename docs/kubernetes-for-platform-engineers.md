@@ -7,6 +7,7 @@ description: "Kubernetes for Platform Engineers: a 3-day hands-on CKA prep cours
 
 import CourseSchema from '@site/src/components/CourseSchema';
 import CourseFaq from '@site/src/components/CourseFaq';
+import Lesson from '@site/src/components/Lesson';
 
 <CourseSchema
   name="Kubernetes for Platform Engineers"
@@ -76,14 +77,16 @@ To get the most out of this course, you should have:
 
 ### Day 1
 
-#### Course introduction
+<Lesson title="Course introduction">
 
 - Course goals
 - Recommended lectures
 - Kubernetes certifications
 - Your practice environment
 
-#### Services and Load Balancing
+</Lesson>
+
+<Lesson title="Services and Load Balancing">
 
 - Multi-Port Services
 - Service types
@@ -93,7 +96,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Exposing your application inside and outside of a Kubernetes cluster
 
-#### ReplicaSets and Deployments
+</Lesson>
+
+<Lesson title="ReplicaSets and Deployments">
 
 - Controller Objects
 - ReplicaSets and Deployments
@@ -103,7 +108,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Deploy a real application on a Kubernetes cluster
 
-#### DaemonSets and StatefulSets
+</Lesson>
+
+<Lesson title="DaemonSets and StatefulSets">
 
 - DaemonSet overview
 - DaemonSet vs Deployment
@@ -114,7 +121,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Work with DaemonSets and deploy a stateful application on a Kubernetes cluster
 
-#### Advanced Kubernetes Networking
+</Lesson>
+
+<Lesson title="Advanced Kubernetes Networking">
 
 - Networking implementation on Kubernetes
 - Container Network Interface (CNI)
@@ -124,9 +133,11 @@ To get the most out of this course, you should have:
 
 **Lab:** Secure an application using network policies
 
+</Lesson>
+
 ### Day 2
 
-#### Mastering kubectl
+<Lesson title="Mastering kubectl">
 
 - Configuration Best Practices
 - Kubeconfig
@@ -135,7 +146,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Boost your kubectl productivity
 
-#### Role-Based Access Control
+</Lesson>
+
+<Lesson title="Role-Based Access Control">
 
 - Authorization with RBAC
 - Roles and ClusterRoles
@@ -145,7 +158,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Create a user with limited access on a Kubernetes namespace
 
-#### Multi-Tenancy
+</Lesson>
+
+<Lesson title="Multi-Tenancy">
 
 - Types of workloads
 - Managing compute allocation and quotas
@@ -153,7 +168,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Isolate a namespace on a Kubernetes cluster
 
-#### Create a Kubernetes Cluster
+</Lesson>
+
+<Lesson title="Create a Kubernetes Cluster">
 
 - Planning a cluster
 - Kubeadm - Key design takeaways
@@ -161,9 +178,11 @@ To get the most out of this course, you should have:
 
 **Lab:** Create and configure a Kubernetes cluster using kubeadm
 
+</Lesson>
+
 ### Day 3
 
-#### Observability
+<Lesson title="Observability">
 
 - Monitoring Kubernetes components with Prometheus
 - Set up Prometheus on Kubernetes
@@ -172,7 +191,9 @@ To get the most out of this course, you should have:
 
 **Lab:** Use Prometheus to monitor Kubernetes components
 
-#### Deployment strategies on Kubernetes
+</Lesson>
+
+<Lesson title="Deployment strategies on Kubernetes">
 
 - Recreate strategy
 - RollingUpdate strategy
@@ -183,20 +204,26 @@ To get the most out of this course, you should have:
 
 **Lab:** Deploy an application on Kubernetes using Blue/Green and Canary strategies
 
-#### Interacting with Kubernetes using AI agents
+</Lesson>
+
+<Lesson title="Interacting with Kubernetes using AI agents">
 
 - AI agents for platform work: how Claude Code and OpenCode run kubectl, helm and kubeadm for you
 - AGENTS.md and skills: give the agent your cluster runbooks, conventions and upgrade procedures
 - Guardrails: a dedicated read-only identity for the agent, human approval for every change, never admin.conf
 - Agent-assisted troubleshooting: events, logs and node status, with a human validating the fix
 
-#### Troubleshooting and CTF
+</Lesson>
+
+<Lesson title="Troubleshooting and CTF">
 
 - Logging
 - Strategies to debug applications and Kubernetes components
 - Troubleshooting an application deployed on a Kubernetes cluster
 
 **Lab:** Solve real Kubernetes application challenges in a 2h "Capture the Flag" session
+
+</Lesson>
 
 ## Frequently asked questions {/* #faq */}
 

@@ -1,0 +1,112 @@
+.lesson {
+  margin-bottom: 0.625rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: var(--ifm-global-radius);
+  background-color: var(--ifm-background-surface-color);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lesson:hover,
+.lesson[open] {
+  border-color: var(--ifm-color-primary);
+}
+
+.lesson[open] {
+  box-shadow: 0 4px 12px rgba(30, 64, 175, 0.12);
+}
+
+.summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 1.1rem;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.summary::-webkit-details-marker {
+  display: none;
+}
+
+.summary:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+  border-radius: var(--ifm-global-radius);
+}
+
+.title {
+  font-weight: var(--ifm-font-weight-semibold);
+  font-size: 1.05rem;
+  color: var(--ifm-heading-color);
+}
+
+.lesson[open] .title {
+  color: var(--ifm-color-primary);
+}
+
+/* "+" drawn with two bars; the vertical bar rotates away when open, leaving "−". */
+.icon {
+  position: relative;
+  flex-shrink: 0;
+  width: 1rem;
+  height: 1rem;
+  color: var(--ifm-color-primary);
+}
+
+.icon::before,
+.icon::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  margin-top: -1px;
+  border-radius: 1px;
+  background-color: currentColor;
+  transition: transform 0.25s ease;
+}
+
+.icon::after {
+  transform: rotate(90deg);
+}
+
+.lesson[open] .icon::after {
+  transform: rotate(0deg);
+}
+
+.content {
+  padding: 0 1.1rem 0.5rem;
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+  padding-top: 0.85rem;
+}
+
+.content > :last-child {
+  margin-bottom: 0.5rem;
+}
+
+/* Smooth open/close in browsers that support animating <details> content. */
+@supports (interpolate-size: allow-keywords) {
+  .lesson {
+    interpolate-size: allow-keywords;
+  }
+
+  .lesson::details-content {
+    height: 0;
+    overflow: hidden;
+    transition: height 0.3s ease, content-visibility 0.3s allow-discrete;
+  }
+
+  .lesson[open]::details-content {
+    height: auto;
+  }
+}
+
+@media print {
+  .lesson::details-content {
+    height: auto;
+    content-visibility: visible;
+  }
+}
